@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Pengangguran Jawa Timur</title>
+  <meta name="description" content="Dashboard interaktif pengangguran Jawa Timur 2020-2026 dari data BPS.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="pjw"><div class="pj-shell">
+  <aside class="pj-bar" id="menu">
+    <div class="pj-brand"><svg viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#fff"/><path d="M6 19v-5M11 19V9M16 19v-7M21 19V6" stroke="#f56a00" stroke-width="3" stroke-linecap="round"/></svg>Kerja Jatim</div>
+    <nav class="pj-navs" aria-label="Halaman">
+      <button type="button" class="pj-nav" data-page="ringkasan" aria-current="page"><svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="7" height="9" rx="2"/><rect x="10" y="1" width="7" height="5" rx="2"/><rect x="1" y="12" width="7" height="5" rx="2"/><rect x="10" y="8" width="7" height="9" rx="2"/></svg>Dashboard</button>
+      <button type="button" class="pj-nav" data-page="daerah"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 16.5s5.5-4.9 5.5-9a5.500 5.500 0 0 0-11 0c0 4.100 5.500 9 5.500 9z"/><circle cx="9" cy="7.300" r="1.900"/></svg>Per daerah</button>
+      <button type="button" class="pj-nav" data-page="temuan"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6.500 13c0-2-2.300-2.800-2.300-5.700a4.800 4.800 0 0 1 9.600 0c0 2.900-2.300 3.700-2.300 5.700zM7 16h4"/></svg>Temuan</button>
+      <button type="button" class="pj-nav" data-page="tentang"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="7.500"/><path d="M9 8.300v4M9 5.400v.1"/></svg>Tentang data</button>
+    </nav>
+    <div class="pj-promo"><b>Turun, tapi belum tentu membaik</b><span>Ada empat hal yang nggak kelihatan dari satu angka saja.</span><button type="button" class="pj-go" data-page="temuan">Lihat temuan</button></div>
+  </aside>
+
+  <div class="pj-main">
+  <section class="pj-page" id="ringkasan">
+    <header class="pj-head">
+      <h1>Pengangguran Jawa Timur</h1>
+      <p>Penganggur berkurang sekitar 50 ribu orang dalam setahun, tapi yang setengah menganggur bertambah sekitar <span class="pj-num" data-draw="est" data-source="tambah_setengah">—</span> ribu.</p>
+    </header>
+    <div class="pj-r1">
+      <div class="pj-card" id="angka-utama">
+        <h2>Agustus 2026</h2>
+        <div class="pj-tiles">
+          <div class="pj-tile"><strong><span data-draw="n" data-source="rilis" data-field="agu2026" data-where="id=tpt">—</span>%</strong><span class="l">menganggur</span></div>
+          <div class="pj-tile b"><strong><span data-draw="n" data-f="0" data-source="rilis" data-field="agu2026" data-where="id=penganggur">—</span> rb</strong><span class="l">orang menganggur</span></div>
+          <div class="pj-tile c"><strong><span data-draw="n" data-source="rilis" data-field="agu2026" data-where="id=bekerja">—</span> jt</strong><span class="l">orang bekerja</span></div>
+        </div>
+      </div>
+      <div class="pj-card" id="angka-ubah">
+        <h2>Perubahan dari Agustus 2025, dalam poin</h2>
+        <div class="pj-tiles">
+          <div class="pj-tile"><strong><span data-draw="n" data-f="s" data-source="rilis" data-field="ubah" data-where="id=tpt">—</span></strong><span class="l">menganggur, membaik</span></div>
+          <div class="pj-tile b"><strong><span data-draw="n" data-f="s" data-source="rilis" data-field="ubah" data-where="id=setengah">—</span></strong><span class="l">setengah menganggur, memburuk</span></div>
+          <div class="pj-tile c"><strong><span data-draw="n" data-f="s" data-source="rilis" data-field="ubah" data-where="id=penuh">—</span></strong><span class="l">pekerja penuh, memburuk</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="pj-r2">
+      <div class="pj-card" id="triwulan">
+        <h2>Tingkat pengangguran per tiga bulan</h2>
+        <div class="pj-top"><span class="pj-big"><span data-draw="n" data-source="rilis" data-field="agu2026" data-where="id=tpt">—</span>%</span><span class="pj-chip pj-bad">▲ <span data-draw="n" data-f="s" data-source="ubah_triwulan" data-field="ubah" data-row="0">—</span> poin dari Mei</span></div>
+        <div class="pj-chart" data-draw="tri" data-source="triwulan" style="min-height:210px"></div>
+      </div>
+      <div class="pj-card" id="tren">
+        <div class="pj-top"><h2>Tren tiap Agustus, dalam persen</h2><label>Bandingkan <select class="dash-select" data-draw="pilihDaerah" aria-label="Daerah pembanding" data-source="kabkota"></select></label></div>
+        <div class="pj-key"><span><i class="k1"></i>Jawa Timur</span><span><i class="k3"></i>Indonesia</span><span><i class="k4"></i><b style="font-weight:400" data-draw="namaDaerah">—</b> (sampai 2025)</span></div>
+        <div class="pj-chart" data-draw="tren" data-source="tren kabkota" style="min-height:230px"></div>
+      </div>
+    </div>
+    <div class="pj-r3">
+      <div class="pj-card" id="jam-kerja">
+        <h2>Jam kerja orang yang bekerja</h2>
+        <div class="pj-chart" data-draw="donat" data-source="rilis" style="min-height:190px"></div>
+        <div class="pj-key"><span><i class="k1"></i>Pekerja penuh</span><span><i class="k6"></i>Paruh waktu</span><span><i class="k5"></i>Setengah menganggur</span></div>
+        <p class="pj-cap">Setengah menganggur: kerja di bawah 35 jam seminggu dan masih mau kerja lagi.</p>
+      </div>
+      <div class="pj-card" id="kelompok">
+        <h2>Pengangguran per kelompok</h2>
+        <div class="pj-key"><span><i class="k1"></i>2026, dalam persen</span><span><i class="k7"></i>2025</span></div>
+        <div class="pj-chart" data-draw="kel" data-source="kelompok" style="min-height:220px"></div>
+      </div>
+      <div class="pj-card" id="sebaran-daerah">
+        <h2>Jumlah daerah menurut tingkat pengangguran</h2>
+        <div class="pj-key"><span><i class="k5"></i>5% ke atas</span><span><i class="k1"></i>3 sampai 5%</span><span><i class="k6"></i>Di bawah 3%</span></div>
+        <div class="pj-chart" data-draw="sebar" data-source="sebaran" style="min-height:220px"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pj-page" id="daerah" hidden>
+    <header class="pj-head"><h1>Per daerah</h1><p>Data per daerah baru tersedia sampai Agustus 2025. Klik batang atau pilih daerah untuk melihat riwayatnya.</p></header>
+    <div class="pj-ctl">
+      <label>Tahun <select class="dash-select" data-draw="pilihTahun" aria-label="Tahun"></select></label>
+      <label>Daerah <select class="dash-select" data-draw="pilihDaerah" aria-label="Daerah" data-source="kabkota"></select></label>
+    </div>
+    <div class="pj-two">
+      <div class="pj-card" id="peringkat">
+        <h2>Peringkat 38 daerah, dalam persen</h2>
+        <div class="pj-key"><span><i class="k1"></i>Di atas angka Jawa Timur</span><span><i class="k2"></i>Di bawahnya</span></div>
+        <div class="pj-chart" data-draw="rank" data-source="kabkota tren" style="min-height:760px"></div>
+      </div>
+      <div class="pj-side">
+        <div class="pj-card" id="riwayat">
+          <h2>Riwayat <span data-draw="namaDaerah">—</span></h2>
+          <p class="pj-cap">Dibanding Jawa Timur, dalam persen</p>
+          <div class="pj-chart" data-draw="riwayat" data-source="kabkota tren" style="min-height:240px"></div>
+        </div>
+        <div class="pj-card" id="berubah">
+          <h2>Perubahan terbesar, 2024 ke 2025</h2>
+          <p class="pj-cap"><span class="pj-num" data-draw="n" data-f="0" data-source="hitung_daerah" data-field="turun" data-row="0">—</span> dari 38 daerah turun, <span class="pj-num" data-draw="n" data-f="0" data-source="hitung_daerah" data-field="naik" data-row="0">—</span> naik. Grafik menunjukkan yang naik dan enam penurunan terbesar, dalam poin.</p>
+          <div class="pj-chart" data-draw="berubah" data-source="ubah_daerah" style="min-height:220px"></div>
+        </div>
+      </div>
+    </div>
+    <details class="pj-card" id="tabel">
+      <summary>Lihat tabel lengkap 38 daerah, 2020–2025</summary>
+      <div class="pj-scroll">
+        <table class="pj-tbl" data-source="ubah_daerah">
+          <thead><tr><th data-field="daerah">Daerah</th><th data-field="t2020">2020</th><th data-field="t2021">2021</th><th data-field="t2022">2022</th><th data-field="t2023">2023</th><th data-field="t2024">2024</th><th data-field="t2025">2025</th><th data-field="ubah1">Ubah 2024–25</th><th data-field="ubah5">Ubah 2020–25</th></tr></thead>
+          <tbody data-draw="tabel"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section class="pj-page" id="temuan" hidden>
+    <header class="pj-head"><h1>Temuan</h1><p>Yang nggak kelihatan kalau cuma lihat satu angka.</p></header>
+    <div class="pj-two">
+      <div class="pj-card" id="temuan-jam"><h2>Kerjanya ada, jamnya kurang</h2><p>Setengah menganggur naik ke <span class="pj-num" data-draw="n" data-source="rilis" data-field="agu2026" data-where="id=setengah">—</span>% dan pekerja penuh turun ke <span class="pj-num" data-draw="n" data-source="rilis" data-field="agu2026" data-where="id=penuh">—</span>%. Kabar baiknya, porsi pekerja formal naik jadi <span class="pj-num" data-draw="n" data-source="rilis" data-field="agu2026" data-where="id=formal">—</span>%.</p></div>
+      <div class="pj-card" id="temuan-mei"><h2>Dibanding Mei 2026, pengangguran naik lagi</h2><p>Turun kalau dibanding setahun lalu, tapi naik <span class="pj-num" data-draw="n" data-source="ubah_triwulan" data-field="ubah" data-row="0">—</span> poin dari Mei. Bisa jadi ini musiman, misalnya karena lulusan baru mulai cari kerja. Satu tahun data belum cukup buat memastikan.</p></div>
+      <div class="pj-card" id="temuan-kelompok"><h2>Lulusan universitas dan warga desa memburuk</h2><p>Pengangguran lulusan universitas naik dari <span class="pj-num" data-draw="n" data-source="kelompok" data-field="agu2025" data-where="kelompok=Lulusan universitas">—</span>% ke <span class="pj-num" data-draw="n" data-source="kelompok" data-field="agu2026" data-where="kelompok=Lulusan universitas">—</span>%. Lulusan SMK masih yang tertinggi, walau sudah membaik.</p></div>
+      <div class="pj-card" id="temuan-daerah"><h2>Angka rendah belum tentu sejahtera</h2><p>Di daerah yang banyak pertaniannya, orang bisa tetap tercatat bekerja walau jam atau upahnya kecil. Dashboard ini belum punya data upah untuk mengujinya.</p></div>
+    </div>
+    <div class="pj-card" id="saran"><h2>Saran</h2>
+      <ol class="pj-list">
+        <li><b>Jangan pakai satu angka saja.</b> Pantau pengangguran bareng setengah menganggur, karena keduanya bergerak berlawanan arah tahun ini.</li>
+        <li><b>Cek lulusan universitas lebih dulu.</b> Kenaikannya paling besar. Perlu dicari tahu jurusan apa dan lowongan apa yang belum cocok.</li>
+        <li><b>Dekati per daerah.</b> Sidoarjo, Kota Malang, dan Gresik butuh perhatian karena angkanya tinggi. Kota Mojokerto dan Kota Probolinggo karena arahnya naik.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="pj-page" id="tentang" hidden>
+    <header class="pj-head"><h1>Tentang data</h1><p>Semua angka berasal dari survei tenaga kerja BPS.</p></header>
+    <div class="pj-card" id="batas"><h2>Batas data ini</h2>
+      <ul class="pj-list">
+        <li>Hasil survei selalu mungkin meleset, apalagi di tingkat daerah. Kota Batu tercatat 8,43% di 2022, lalu 4,52% setahun kemudian.</li>
+        <li>Angka 2018–2021 dihitung BPS dengan dasar jumlah penduduk yang lebih lama. Perbandingan 2021 ke 2022 jangan dibaca terlalu kaku.</li>
+        <li>Tambahan orang setengah menganggur adalah perkiraan: persentase dikali jumlah orang bekerja, bukan angka rilis BPS.</li>
+        <li>Rincian kelompok dan jam kerja diambil dari berita yang mengutip BPS. Sebagian angka 2025 dihitung mundur dari perubahan yang dirilis.</li>
+        <li>Lulusan SD, SMP, dan diploma tidak ditampilkan karena angka Agustus 2026-nya tidak ada di sumber yang dipakai.</li>
+        <li>Dashboard ini menunjukkan apa yang terjadi, bukan membuktikan penyebabnya.</li>
+      </ul>
+    </div>
+  </section>
+  </div>
+</div></div>
+<script src="lib/d3.min.js"></script>
+<script src="data/data.js"></script>
+<script src="js/dash.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

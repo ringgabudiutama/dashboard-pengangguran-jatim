@@ -1,0 +1,8 @@
+id,indikator,satuan,agu2025,agu2026,ubah,sumber
+tpt,Tingkat pengangguran,%,3.88,3.6,-0.28,Rilis BPS Jatim 5 Nov 2026
+penganggur,Jumlah penganggur,ribu orang,960.7,910,-50.17,BPS Jatim via JatimTIMES dan Barometer Jatim (2026 dibulatkan BPS)
+bekerja,Penduduk bekerja,juta orang; perubahan dalam ribu,,24.36,559.62,Rilis BPS Jatim 5 Nov 2026
+setengah,Setengah menganggur,% dari yang bekerja,6.56,8.03,1.47,"BPS Jatim via Harian Bhirawa; 2025 = 8,03 - 1,47"
+paruh,Paruh waktu,% dari yang bekerja,26.84,27.87,1.03,"BPS Jatim via Harian Bhirawa; 2025 = 27,87 - 1,03"
+penuh,Pekerja penuh,% dari yang bekerja,66.6,64.1,-2.5,BPS Jatim via Harian Bhirawa
+formal,Pekerja formal,% dari yang bekerja,38.27,39.27,1.0,"Rilis BPS Jatim 5 Nov 2026; 2025 = 39,27 - 1,00"
