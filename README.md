@@ -63,4 +63,4 @@ lib/d3.min.js           pustaka grafik
 - Data per daerah baru tersedia sampai Agustus 2025.
 - Sebagian angka 2025 dihitung mundur dari perubahan yang dirilis BPS.
 - Dashboard ini menunjukkan apa yang terjadi, bukan membuktikan penyebabnya.
-# dashboard-pengangguran-jatim--data-alayst
+
