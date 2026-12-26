@@ -1,8 +1,16 @@
 # Dashboard Pengangguran Jawa Timur
 
+![Dashboard Pengangguran Jawa Timur](docs/gambar/sampul.jpg)
+
 Dashboard interaktif tentang pengangguran di Jawa Timur, 2020–2026, memakai data BPS.
 
-![Tampilan dashboard](docs/screenshot.png)
+**[Buka dashboardnya](https://dashboard-pengangguran-jatim.vercel.app)**
+
+| | |
+| --- | --- |
+| **Peran** | Analisis data dan visualisasi |
+| **Teknologi** | JavaScript, D3.js, Python |
+| **Data** | BPS Jawa Timur, 2020–2026 |
 
 ## Pertanyaan yang dijawab
 
@@ -64,3 +72,11 @@ lib/d3.min.js           pustaka grafik
 - Sebagian angka 2025 dihitung mundur dari perubahan yang dirilis BPS.
 - Dashboard ini menunjukkan apa yang terjadi, bukan membuktikan penyebabnya.
 
+## Proyek terkait
+
+Proyek pasangannya: [Prediksi Pengangguran Jawa Timur 2026](https://github.com/ringgabudiutama/prediksi-pengangguran-jatim), yang menebak angka berikutnya.
+
+## Pembuat
+
+Ringga Budi Utama, mahasiswa D-IV Teknik Informatika Politeknik Negeri Malang.
+[Portofolio](https://ringgabudiutama.vercel.app) | [LinkedIn](https://www.linkedin.com/in/ringgabudiutama) | [Email](mailto:ringgabudiutama819@gmail.com)
